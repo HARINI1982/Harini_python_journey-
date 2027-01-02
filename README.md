@@ -17,12 +17,14 @@ My Projects
 - Calculates total and average marks.
 - Displays the student's grade.
 
+
 2. Weather Application
 
 - Developed using Python.
 - Takes a city name as input.
 - Fetches weather information using an online API.
 - Displays temperature, humidity, and wind speed.
+https://github.com/HARINI1982/Weather_App_journey-
 
 Skills
 

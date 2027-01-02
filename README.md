@@ -16,7 +16,7 @@ My Projects
 - Takes five subject marks as input.
 - Calculates total and average marks.
 - Displays the student's grade.
-
+https://github.com/HARINI1982/Harini_python_journey-/tree/main
 
 2. Weather Application
 
